@@ -1,0 +1,3 @@
+welcom to aiml internship 2026
+python file handling 
+
